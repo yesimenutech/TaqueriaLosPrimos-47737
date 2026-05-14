@@ -1,0 +1,1171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taqueria Los Primos | Auténtica Comida Mexicano-Guatemalteca</title>
+    
+    <!-- Meta Tags para SEO -->
+    <meta name="description" content="Taqueria Los Primos: auténtica comida mexicana y guatemalteca en Coffeyville, KS. Tacos, tradición y sabor casero. ¡Ordena en línea!">
+    <meta name="keywords" content="taqueria, comida mexicana, comida guatemalteca, tacos, Coffeyville, delivery, restaurant mexicano">
+    <meta name="author" content="Taqueria Los Primos">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="Spanish">
+    <meta property="og:title" content="Taqueria Los Primos - Auténtico Sabor Mexicano y Guatemalteco">
+    <meta property="og:description" content="Sabores tradicionales de México y Guatemala, hechos con pasión y recetas familiares.">
+    <meta property="og:type" content="restaurant">
+    <meta property="og:locale" content="es_ES">
+    <meta name="twitter:card" content="summary_large_image">
+    
+    <link rel="icon" id="favicon" type="image/png" href="https://res.cloudinary.com/dbbjxhvz5/image/upload/v1778770464/nbdojqgnbkw07ky1ypwt.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <style>
+        /* Reset and Base Styles */
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --color-primary: #8B5A2B;      /* Marrón tierra */
+            --color-primary-hover: #6B3E1A; /* Marrón más oscuro */
+            --color-secondary: #2E7D32;     /* Verde agave */
+            --color-accent: #1565C0;         /* Azul maya */
+            --color-text-dark: #4E342E;      /* Marrón oscuro */
+            --color-text-light: #6D4C41;     /* Marrón claro */
+            --color-white: #FFF8F0;          /* Blanco cálido */
+            --color-background: #FDF8F0;     /* Fondo crema */
+            --color-footer: #3E2723;          /* Marrón muy oscuro */
+            --font-serif: 'PT Serif', Georgia, serif;
+            --font-sans: 'Open Sans', Arial, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            font-size: 16px;
+            line-height: 1.6;
+            color: var(--color-text-dark);
+            background-color: var(--color-background);
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Navbar */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background-color: var(--color-white);
+            z-index: 1000;
+            padding: 15px 0;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .navbar-brand {
+            font-family: var(--font-sans);
+            font-size: 20px;
+            font-weight: 400;
+            color: var(--color-primary);
+            letter-spacing: 0.5px;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .nav-link {
+            font-size: 14px;
+            font-weight: 600;
+            text-transform: uppercase;
+            color: var(--color-primary);
+            letter-spacing: 1px;
+            transition: color 0.3s ease;
+        }
+
+        .nav-link:hover {
+            color: var(--color-primary-hover);
+        }
+
+        .navbar-toggler {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 5px;
+        }
+
+        .toggler-icon {
+            width: 25px;
+            height: 2px;
+            background-color: var(--color-text-dark);
+            transition: all 0.3s ease;
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            height: 80vh;
+            min-height: 600px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-image: url('https://res.cloudinary.com/dbbjxhvz5/image/upload/v1777151404/yiebnrm6l10wizbcdbp2.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.5);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            color: var(--color-white);
+            padding: 0 20px;
+            max-width: 900px;
+        }
+
+        .hero-subtitle {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            font-family: var(--font-sans);
+            font-size: 16px;
+            font-weight: 300;
+            margin-bottom: 20px;
+        }
+
+        .line-decoration {
+            width: 40px;
+            height: 2px;
+            background-color: var(--color-white);
+            opacity: 0.7;
+        }
+
+        .hero-logo-container {
+            margin-bottom: 30px;
+        }
+
+        .hero-logo {
+            max-height: 120px;
+            width: auto;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .hero-title {
+            font-family: var(--font-serif);
+            font-size: 72px;
+            font-style: italic;
+            font-weight: 400;
+            margin-bottom: 40px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+        }
+
+        .hero-address {
+            font-size: 18px;
+            font-weight: 400;
+            color: var(--color-white);
+            margin-top: 15px;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            font-size: 14px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-radius: 3px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--color-primary);
+            color: var(--color-primary);
+        }
+
+        .btn-outline:hover {
+            background: var(--color-primary);
+            color: var(--color-white);
+        }
+
+        .btn-filled {
+            background: var(--color-primary);
+            border: 2px solid var(--color-primary);
+            color: var(--color-white);
+        }
+
+        .btn-filled:hover {
+            background: var(--color-primary-hover);
+            border-color: var(--color-primary-hover);
+        }
+
+        /* Section Titles */
+        .section-title {
+            font-family: var(--font-serif);
+            font-size: 36px;
+            font-style: italic;
+            font-weight: 400;
+            color: var(--color-primary);
+            margin-bottom: 10px;
+        }
+
+        .section-title.centered {
+            text-align: center;
+        }
+
+        .section-subtitle-container {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 25px;
+        }
+
+        .section-subtitle-container.centered {
+            justify-content: center;
+        }
+
+        .line-small {
+            width: 30px;
+            height: 2px;
+            background-color: var(--color-primary);
+        }
+
+        .section-subtitle {
+            font-size: 13px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--color-secondary);
+        }
+
+        /* About Section */
+        .about-section {
+            padding: 80px 0;
+            background-color: var(--color-background);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: start;
+        }
+
+        .about-text p {
+            color: var(--color-text-light);
+            margin-bottom: 15px;
+            line-height: 1.8;
+        }
+
+        .about-images {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .about-image {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            border: 2px solid var(--color-primary);
+        }
+
+        /* Gallery Section */
+        .gallery-section {
+            padding: 80px 0;
+            background-color: var(--color-background);
+        }
+
+        /* Info Section */
+        .info-section {
+            padding: 80px 0;
+            background-color: var(--color-white);
+        }
+
+        .info-box {
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--color-background);
+            padding: 50px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            border-radius: 15px;
+            border-top: 5px solid var(--color-primary);
+            text-align: center;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .info-item h4 {
+            font-family: var(--font-serif);
+            font-size: 20px;
+            font-style: italic;
+            color: var(--color-primary);
+            margin-bottom: 15px;
+        }
+
+        .info-item p {
+            color: var(--color-text-light);
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        /* Delivery Section */
+        .delivery-section {
+            padding: 80px 0;
+            background-color: var(--color-background);
+        }
+
+        .delivery-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .delivery-text p {
+            color: var(--color-text-light);
+            margin-bottom: 15px;
+            line-height: 1.8;
+        }
+
+        .delivery-image-container {
+            position: relative;
+        }
+
+        .delivery-image {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            border: 2px solid var(--color-secondary);
+        }
+
+        /* Footer */
+        .site-footer {
+            background-color: var(--color-footer);
+            padding: 60px 0;
+            color: #D7CCC8;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .footer-title {
+            font-family: var(--font-serif);
+            font-size: 20px;
+            font-style: italic;
+            font-weight: 400;
+            color: var(--color-white);
+            margin-bottom: 15px;
+        }
+
+        .footer-col p {
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            .hero-title {
+                font-size: 56px;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about-images {
+                order: -1;
+            }
+
+            .delivery-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .delivery-image-container {
+                order: -1;
+            }
+
+            .info-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .navbar-toggler {
+                display: flex;
+            }
+
+            .nav-menu {
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                flex-direction: column;
+                background-color: var(--color-white);
+                padding: 20px;
+                gap: 15px;
+                box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+                transform: translateY(-100%);
+                opacity: 0;
+                visibility: hidden;
+                transition: all 0.3s ease;
+            }
+
+            .nav-menu.active {
+                transform: translateY(0);
+                opacity: 1;
+                visibility: visible;
+            }
+
+            .hero-title {
+                font-size: 42px;
+            }
+
+            .hero-subtitle {
+                font-size: 14px;
+            }
+
+            .line-decoration {
+                width: 25px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-title {
+                font-size: 32px;
+            }
+
+            .section-title {
+                font-size: 28px;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .btn {
+                width: 100%;
+                max-width: 250px;
+                text-align: center;
+            }
+
+            .about-images {
+                grid-template-columns: 1fr;
+            }
+
+            .about-image {
+                height: 250px;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero-content {
+            animation: fadeInUp 1s ease-out;
+        }
+
+        /* Scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--color-primary);
+            border-radius: 5px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--color-primary-hover);
+        }
+    </style>
+    <script>
+        window.MENU_TECH_STATE = {
+            "lang": "es",
+            "showReservations": false,
+            "showAbout": true,
+            "showPromo": false,
+            "showGallery": true,
+            "showCatering": false,
+            "showInfo": true,
+            "showDelivery": true,
+            "cuid": "3122d044-4199-471f-84b5-dd53f24215b9",
+            "ruid": "cc88bea9-d752-408f-b26e-dbd982fc072f",
+            "title": "Taqueria Los Primos",
+            "logoImg": "https://res.cloudinary.com/dbbjxhvz5/image/upload/v1778770464/nbdojqgnbkw07ky1ypwt.png",
+            "heroAddress": "702 W 11th St, Coffeyville, KS 67337",
+            "heroImg": "https://res.cloudinary.com/dbbjxhvz5/image/upload/v1778770512/mnzbormdhtauqdstloif.png",
+            "aboutImg1": "https://res.cloudinary.com/dbbjxhvz5/image/upload/v1778770563/tnd7tayptgzlygnw5hxq.png",
+            "aboutImg2": "https://res.cloudinary.com/dbbjxhvz5/image/upload/v1778770570/dayajmsj6pz1t1bdv0gn.png",
+            "deliveryImg": "https://res.cloudinary.com/dbbjxhvz5/image/upload/v1778770665/o6cup4ynpzknbnxaotac.png",
+            "gallery": [
+                "https://res.cloudinary.com/dbbjxhvz5/image/upload/v1778770583/ggxzhccujymrhsusmlnm.png",
+                "https://res.cloudinary.com/dbbjxhvz5/image/upload/v1778770593/s3rlhtbmvrdyghpxekgi.png",
+                "https://res.cloudinary.com/dbbjxhvz5/image/upload/v1778770594/v6toyo9lx5rcjozqdx2z.png",
+                "https://res.cloudinary.com/dbbjxhvz5/image/upload/v1778770596/azshayo4m72cukwabt6n.png",
+                "https://res.cloudinary.com/dbbjxhvz5/image/upload/v1778770597/zy5fdncimmwv6t2dq74h.png",
+                "https://res.cloudinary.com/dbbjxhvz5/image/upload/v1778770598/qnxr56gfomi9mjxe52pn.png",
+                "https://res.cloudinary.com/dbbjxhvz5/image/upload/v1778770600/qfi9hqx6gx9ac4eqthsl.png",
+                "https://res.cloudinary.com/dbbjxhvz5/image/upload/v1778770601/s0qesb1wxtxai7pmdyvp.png"
+            ],
+            "contact": {
+                "phone": "(620) 333-2850",
+                "address": "702 W 11th St, Coffeyville, KS 67337",
+                "hours": "Lunes - Domingo: 5PM - 10PM"
+            },
+            "socials": [
+                {"platform": "instagram", "url": "#"},
+                {"platform": "facebook", "url": "https://www.facebook.com/p/Taqueria-los-primos-100085713606111/"}
+            ],
+            "paragraphs": {
+                "about": "En Taqueria Los Primos cada platillo cuenta una historia de trabajo duro, tradición y familia. Inspirados en auténticas recetas guatemaltecas y mexicanas, convertimos un sueño en un lugar donde la comida se hace con pasión y todos se sienten como en casa.\n\nDesde tacos llenos de sabor hasta recetas caseras tradicionales preparadas con ingredientes frescos, cada bocado refleja el orgullo de nuestras raíces y el deseo de compartir nuestra cultura con la comunidad. A través de años de dedicación y apoyo familiar, Taqueria Los Primos sigue creciendo como un lugar acogedor para amigos, familias y amantes de la auténtica comida latina.",
+                "delivery": "Tradición, familia y recetas llenas de sabor hechas con pasión todos los días."
+            },
+            "titles": {
+                "about-title": "Somos Taqueria Los Primos",
+                "about-subtitle": "Nuestra Historia",
+                "gallery-title": "Deliciosa Comida Mexicano-Guatemalteca",
+                "gallery-subtitle": "Amor al Primer Bocado",
+                "delivery-title": "Auténtico Sabor Mexicano y Guatemalteco",
+                "delivery-subtitle": "Servicio Como en Casa",
+                "info-title": "Información",
+                "info-subtitle": "Visítanos"
+            },
+            "info": {
+                "hours": "Lunes a Sábado • 11:00 AM – 9:00 PM\nDomingo • 11:00 AM – 7:00 PM",
+                "phone": "(620) 333 - 2850",
+                "address": "702 W 11th St, Coffeyville, KS 67337"
+            }
+        };
+    </script>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="navbar-brand" id="nav-brand">Taqueria Los Primos</a>
+            <button class="navbar-toggler" id="navbar-toggler" aria-label="Toggle navigation">
+                <span class="toggler-icon"></span>
+                <span class="toggler-icon"></span>
+                <span class="toggler-icon"></span>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#" class="nav-link active">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#gallery-section" class="nav-link">Galería</a>
+                </li>
+                <li class="nav-item" style="display: flex; align-items: center; gap: 10px; margin-left: 10px; border-left: 1px solid #eee; padding-left: 20px;">
+                    <span id="lang-es" style="cursor: pointer; font-weight: 700; color: var(--color-primary); font-size: 12px;">ES</span>
+                    <span style="color: #eee;">|</span>
+                    <span id="lang-en" style="cursor: pointer; font-weight: 400; color: #999; font-size: 12px;">EN</span>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-logo-container">
+                <img src="https://res.cloudinary.com/dbbjxhvz5/image/upload/v1778770464/nbdojqgnbkw07ky1ypwt.png" id="hero-logo" alt="Logo" class="hero-logo">
+            </div>
+            <h2 class="hero-subtitle">
+                <span></span>
+            </h2>
+            <div class="hero-buttons">
+                <script src="https://www.fbgcdn.com/embedder/js/ewm2.js"></script>
+                <script src="https://menutech.xyz/menutechUI.min.js"></script>
+                <menutech-orders id="hero-orders" cuid="3122d044-4199-471f-84b5-dd53f24215b9" ruid="cc88bea9-d752-408f-b26e-dbd982fc072f" background="#8B5A2B" color="#ffffff" data-glf-cuid="3122d044-4199-471f-84b5-dd53f24215b9" data-glf-ruid="cc88bea9-d752-408f-b26e-dbd982fc072f">
+                </menutech-orders>
+                <div id="hero-reservations-wrapper" style="display: none;">
+                    <menutech-reservations id="hero-reservations" cuid="3122d044-4199-471f-84b5-dd53f24215b9" ruid="cc88bea9-d752-408f-b26e-dbd982fc072f" background="#1565C0" color="#ffffff" data-glf-cuid="3122d044-4199-471f-84b5-dd53f24215b9" data-glf-ruid="cc88bea9-d752-408f-b26e-dbd982fc072f" data-glf-reservation="true">
+                    </menutech-reservations>
+                </div>
+                <script>
+                setTimeout(() => { if(window.glfBindButtons) window.glfBindButtons(); }, 1000);
+                </script>
+            </div>
+            <p class="hero-address" id="hero-address">702 W 11th St, Coffeyville, KS 67337</p>
+        </div>
+    </header>
+
+    <!-- About Us Section -->
+    <section class="about-section" id="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2 class="section-title" id="about-title">Somos Taqueria Los Primos</h2>
+                    <span class="section-subtitle-container">
+                        <span class="line-small"></span>
+                        <span class="section-subtitle" id="about-subtitle">Nuestra Historia</span>
+                    </span>
+                    <p id="about-p1">En Taqueria Los Primos cada platillo cuenta una historia de trabajo duro, tradición y familia. Inspirados en auténticas recetas guatemaltecas y mexicanas, convertimos un sueño en un lugar donde la comida se hace con pasión y todos se sienten como en casa.</p>
+                    <p id="about-p2">Desde tacos llenos de sabor hasta recetas caseras tradicionales preparadas con ingredientes frescos, cada bocado refleja el orgullo de nuestras raíces y el deseo de compartir nuestra cultura con la comunidad.</p>
+                    <p id="about-p3">A través de años de dedicación y apoyo familiar, Taqueria Los Primos sigue creciendo como un lugar acogedor para amigos, familias y amantes de la auténtica comida latina.</p>
+                </div>
+                <div class="about-images">
+                    <img id="about-img-1" src="https://res.cloudinary.com/dbbjxhvz5/image/upload/v1778770563/tnd7tayptgzlygnw5hxq.png" alt="Platillo Mexicano" class="about-image">
+                    <img id="about-img-2" src="https://res.cloudinary.com/dbbjxhvz5/image/upload/v1778770570/dayajmsj6pz1t1bdv0gn.png" alt="Comida Guatemalteca" class="about-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section" id="gallery-section">
+        <div class="container">
+            <h2 class="section-title centered" id="gallery-title">Deliciosa Comida Mexicano-Guatemalteca</h2>
+            <span class="section-subtitle-container centered">
+                <span class="line-small"></span>
+                <span class="section-subtitle" id="gallery-subtitle">Amor al Primer Bocado</span>
+            </span>
+            <style>
+                #gallery-container {
+                    display: flex;
+                    flex-wrap: wrap;
+                    gap: 20px;
+                    margin-top: 40px;
+                    justify-content: center;
+                }
+                .gallery-img {
+                    width: calc(33.333% - 14px);
+                    aspect-ratio: 1 / 1;
+                    object-fit: cover;
+                    border-radius: 10px;
+                    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+                    transition: transform 0.3s ease;
+                    border: 2px solid var(--color-secondary);
+                }
+                .gallery-img:hover {
+                    transform: scale(1.02);
+                }
+                @media (max-width: 768px) {
+                    .gallery-img {
+                        width: calc(50% - 10px);
+                    }
+                }
+            </style>
+            <div id="gallery-container">
+                <!-- Gallery images will be loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Info Section -->
+    <section class="info-section" id="info-section">
+        <div class="container">
+            <div class="info-box">
+                <h2 class="section-title centered" id="info-title">Información</h2>
+                <span class="section-subtitle-container centered">
+                    <span class="line-small"></span>
+                    <span class="section-subtitle" id="info-subtitle">Visítanos</span>
+                </span>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <h4 id="info-hours-title">Horarios</h4>
+                        <p id="info-hours">Lunes a Sábado • 11:00 AM – 9:00 PM<br>Domingo • 11:00 AM – 7:00 PM</p>
+                    </div>
+                    <div class="info-item">
+                        <h4 id="info-phone-title">Teléfono</h4>
+                        <p id="info-phone">(620) 333 - 2850</p>
+                    </div>
+                    <div class="info-item">
+                        <h4 id="info-address-title">Dirección</h4>
+                        <p id="info-address">702 W 11th St, Coffeyville, KS 67337</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Delivery Section -->
+    <section class="delivery-section" id="delivery-section">
+        <div class="container">
+            <div class="delivery-grid">
+                <div class="delivery-text">
+                    <h2 class="section-title" id="delivery-title">Auténtico Sabor Mexicano y Guatemalteco</h2>
+                    <span class="section-subtitle-container">
+                        <span class="line-small"></span>
+                        <span class="section-subtitle" id="delivery-subtitle">Servicio Como en Casa</span>
+                    </span>
+                    <p id="delivery-p1">Tradición, familia y recetas llenas de sabor hechas con pasión todos los días.</p>
+                    <p id="delivery-p2">Cuando quieras disfrutar de la mejor comida sin salir de casa, nuestro servicio a domicilio es tu mejor opción.</p>
+                    <p id="delivery-p3">Simplemente selecciona "Delivery" al finalizar tu pedido y disfruta de la auténtica experiencia Taqueria Los Primos donde estés.</p>
+                </div>
+                <div class="delivery-image-container">
+                    <img id="delivery-image" src="https://res.cloudinary.com/dbbjxhvz5/image/upload/v1778770665/o6cup4ynpzknbnxaotac.png" alt="Delivery de Comida" class="delivery-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4 class="footer-title" id="footer-contact-title">Contáctanos</h4>
+                    <p id="footer-address">702 W 11th St, Coffeyville, KS 67337</p>
+                    <p id="footer-phone">Teléfono: (620) 333 - 2850</p>
+                    <div id="social-icons" style="margin-top: 20px; display: flex; gap: 15px;">
+                        <!-- Social Networks dynamically added here -->
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title" id="footer-hours-title">Horarios</h4>
+                    <p id="footer-hours">Lunes a Sábado • 11:00 AM – 9:00 PM<br>Domingo • 11:00 AM – 7:00 PM</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Traducción mejorada para todo el sitio
+        const translations = {
+            es: {
+                // Navegación
+                'nav-brand': 'Taqueria Los Primos',
+                'nav-home': 'Inicio',
+                'nav-gallery': 'Galería',
+                // Hero y general
+                'hero-address': '702 W 11th St, Coffeyville, KS 67337',
+                // About
+                'about-title': 'Somos Taqueria Los Primos',
+                'about-subtitle': 'Nuestra Historia',
+                'about-p1': 'En Taqueria Los Primos cada platillo cuenta una historia de trabajo duro, tradición y familia. Inspirados en auténticas recetas guatemaltecas y mexicanas, convertimos un sueño en un lugar donde la comida se hace con pasión y todos se sienten como en casa.',
+                'about-p2': 'Desde tacos llenos de sabor hasta recetas caseras tradicionales preparadas con ingredientes frescos, cada bocado refleja el orgullo de nuestras raíces y el deseo de compartir nuestra cultura con la comunidad.',
+                'about-p3': 'A través de años de dedicación y apoyo familiar, Taqueria Los Primos sigue creciendo como un lugar acogedor para amigos, familias y amantes de la auténtica comida latina.',
+                // Gallery
+                'gallery-title': 'Deliciosa Comida Mexicano-Guatemalteca',
+                'gallery-subtitle': 'Amor al Primer Bocado',
+                // Info
+                'info-title': 'Información',
+                'info-subtitle': 'Visítanos',
+                'info-hours-title': 'Horarios',
+                'info-hours': 'Lunes a Sábado • 11:00 AM – 9:00 PM<br>Domingo • 11:00 AM – 7:00 PM',
+                'info-phone-title': 'Teléfono',
+                'info-phone': '(620) 333 - 2850',
+                'info-address-title': 'Dirección',
+                'info-address': '702 W 11th St, Coffeyville, KS 67337',
+                // Delivery
+                'delivery-title': 'Auténtico Sabor Mexicano y Guatemalteco',
+                'delivery-subtitle': 'Servicio Como en Casa',
+                'delivery-p1': 'Tradición, familia y recetas llenas de sabor hechas con pasión todos los días.',
+                'delivery-p2': 'Cuando quieras disfrutar de la mejor comida sin salir de casa, nuestro servicio a domicilio es tu mejor opción.',
+                'delivery-p3': 'Simplemente selecciona "Delivery" al finalizar tu pedido y disfruta de la auténtica experiencia Taqueria Los Primos donde estés.',
+                // Footer
+                'footer-contact-title': 'Contáctanos',
+                'footer-address': '702 W 11th St, Coffeyville, KS 67337',
+                'footer-phone': 'Teléfono: (620) 333 - 2850',
+                'footer-hours-title': 'Horarios',
+                'footer-hours': 'Lunes a Sábado • 11:00 AM – 9:00 PM<br>Domingo • 11:00 AM – 7:00 PM'
+            },
+            en: {
+                'nav-brand': 'Taqueria Los Primos',
+                'nav-home': 'Home',
+                'nav-gallery': 'Gallery',
+                'hero-address': '702 W 11th St, Coffeyville, KS 67337',
+                'about-title': 'We are Taqueria Los Primos',
+                'about-subtitle': 'Our Story',
+                'about-p1': 'At Taqueria Los Primos every dish tells a story of hard work, tradition, and family. Inspired by authentic Guatemalan and Mexican recipes, we turned a dream into a place where food is made with passion and everyone feels at home.',
+                'about-p2': 'From flavorful tacos to traditional homemade recipes prepared with fresh ingredients, every bite reflects the pride of our roots and the desire to share our culture with the community.',
+                'about-p3': 'Through years of dedication and family support, Taqueria Los Primos continues to grow as a welcoming gathering place for friends, families, and lovers of authentic Latin food.',
+                'gallery-title': 'Delicious Mexican-Guatemalan Food',
+                'gallery-subtitle': 'Love At First Bite',
+                'info-title': 'Information',
+                'info-subtitle': 'Visit Us',
+                'info-hours-title': 'Opening Hours',
+                'info-hours': 'Monday - Saturday • 11:00 AM – 9:00 PM<br>Sunday • 11:00 AM – 7:00 PM',
+                'info-phone-title': 'Phone',
+                'info-phone': '(620) 333 - 2850',
+                'info-address-title': 'Address',
+                'info-address': '702 W 11th St, Coffeyville, KS 67337',
+                'delivery-title': 'Authentic Mexican & Guatemalan Flavor',
+                'delivery-subtitle': 'Service Like at Home',
+                'delivery-p1': 'Tradition, family, and flavorful recipes made with passion every day.',
+                'delivery-p2': 'When you want to enjoy the best food without leaving home, our delivery service is your best choice.',
+                'delivery-p3': 'Simply select "Delivery" at checkout and enjoy the authentic Taqueria Los Primos experience wherever you are.',
+                'footer-contact-title': 'Contact Us',
+                'footer-address': '702 W 11th St, Coffeyville, KS 67337',
+                'footer-phone': 'Phone: (620) 333 - 2850',
+                'footer-hours-title': 'Opening Hours',
+                'footer-hours': 'Monday - Saturday • 11:00 AM – 9:00 PM<br>Sunday • 11:00 AM – 7:00 PM'
+            }
+        };
+
+        let currentLang = 'es';
+
+        function applyLanguage(lang) {
+            currentLang = lang;
+            const t = translations[lang];
+            
+            // Actualizar todos los elementos con ID que están en las traducciones
+            for (const [id, text] of Object.entries(t)) {
+                const element = document.getElementById(id);
+                if (element) {
+                    if (id === 'info-hours' || id === 'footer-hours') {
+                        element.innerHTML = text;
+                    } else {
+                        element.textContent = text;
+                    }
+                }
+            }
+            
+            // Actualizar navegación
+            const homeLink = document.querySelector('.nav-link.active');
+            const galleryLink = document.querySelector('.nav-link:not(.active)');
+            if (homeLink) homeLink.textContent = t['nav-home'];
+            if (galleryLink) galleryLink.textContent = t['nav-gallery'];
+            
+            // Actualizar los títulos de las secciones que vienen de MENU_TECH_STATE
+            if (window.MENU_TECH_STATE && window.MENU_TECH_STATE.titles) {
+                if (lang === 'es') {
+                    document.getElementById('about-title').textContent = window.MENU_TECH_STATE.titles['about-title'] || 'Somos Taqueria Los Primos';
+                    document.getElementById('about-subtitle').textContent = window.MENU_TECH_STATE.titles['about-subtitle'] || 'Nuestra Historia';
+                    document.getElementById('gallery-title').textContent = window.MENU_TECH_STATE.titles['gallery-title'] || 'Deliciosa Comida Mexicano-Guatemalteca';
+                    document.getElementById('gallery-subtitle').textContent = window.MENU_TECH_STATE.titles['gallery-subtitle'] || 'Amor al Primer Bocado';
+                    document.getElementById('delivery-title').textContent = window.MENU_TECH_STATE.titles['delivery-title'] || 'Auténtico Sabor Mexicano y Guatemalteco';
+                    document.getElementById('delivery-subtitle').textContent = window.MENU_TECH_STATE.titles['delivery-subtitle'] || 'Servicio Como en Casa';
+                    document.getElementById('info-title').textContent = window.MENU_TECH_STATE.titles['info-title'] || 'Información';
+                    document.getElementById('info-subtitle').textContent = window.MENU_TECH_STATE.titles['info-subtitle'] || 'Visítanos';
+                } else {
+                    document.getElementById('about-title').textContent = 'We are Taqueria Los Primos';
+                    document.getElementById('about-subtitle').textContent = 'Our Story';
+                    document.getElementById('gallery-title').textContent = 'Delicious Mexican-Guatemalan Food';
+                    document.getElementById('gallery-subtitle').textContent = 'Love At First Bite';
+                    document.getElementById('delivery-title').textContent = 'Authentic Mexican & Guatemalan Flavor';
+                    document.getElementById('delivery-subtitle').textContent = 'Service Like at Home';
+                    document.getElementById('info-title').textContent = 'Information';
+                    document.getElementById('info-subtitle').textContent = 'Visit Us';
+                }
+            }
+            
+            // Actualizar los párrafos de about y delivery desde MENU_TECH_STATE si existen
+            if (window.MENU_TECH_STATE && window.MENU_TECH_STATE.paragraphs) {
+                if (lang === 'es') {
+                    const aboutText = window.MENU_TECH_STATE.paragraphs.about || '';
+                    const parts = aboutText.split('\n\n');
+                    if (parts[0]) document.getElementById('about-p1').textContent = parts[0];
+                    if (parts[1]) document.getElementById('about-p2').textContent = parts[1];
+                    if (parts[2]) document.getElementById('about-p3').textContent = parts[2];
+                    document.getElementById('delivery-p1').textContent = window.MENU_TECH_STATE.paragraphs.delivery || 'Tradición, familia y recetas llenas de sabor hechas con pasión todos los días.';
+                } else {
+                    const aboutText = window.MENU_TECH_STATE.paragraphs.about || '';
+                    const enAbout = aboutText.replace(/En Taqueria Los Primos cada platillo cuenta una historia de trabajo duro, tradición y familia. Inspirados en auténticas recetas guatemaltecas y mexicanas, convertimos un sueño en un lugar donde la comida se hace con pasión y todos se sienten como en casa./g, 
+                        'At Taqueria Los Primos every dish tells a story of hard work, tradition, and family. Inspired by authentic Guatemalan and Mexican recipes, we turned a dream into a place where food is made with passion and everyone feels at home.')
+                        .replace(/Desde tacos llenos de sabor hasta recetas caseras tradicionales preparadas con ingredientes frescos, cada bocado refleja el orgullo de nuestras raíces y el deseo de compartir nuestra cultura con la comunidad./g,
+                        'From flavorful tacos to traditional homemade recipes prepared with fresh ingredients, every bite reflects the pride of our roots and the desire to share our culture with the community.')
+                        .replace(/A través de años de dedicación y apoyo familiar, Taqueria Los Primos sigue creciendo como un lugar acogedor para amigos, familias y amantes de la auténtica comida latina./g,
+                        'Through years of dedication and family support, Taqueria Los Primos continues to grow as a welcoming gathering place for friends, families, and lovers of authentic Latin food.');
+                    const parts = enAbout.split('\n\n');
+                    if (parts[0]) document.getElementById('about-p1').textContent = parts[0];
+                    if (parts[1]) document.getElementById('about-p2').textContent = parts[1];
+                    if (parts[2]) document.getElementById('about-p3').textContent = parts[2];
+                    document.getElementById('delivery-p1').textContent = 'Tradition, family, and flavorful recipes made with passion every day.';
+                }
+            }
+            
+            // Actualizar información de contacto desde MENU_TECH_STATE.info
+            if (window.MENU_TECH_STATE && window.MENU_TECH_STATE.info) {
+                const info = window.MENU_TECH_STATE.info;
+                if (lang === 'es') {
+                    document.getElementById('info-hours').innerHTML = (info.hours || '').replace(/\n/g, '<br>');
+                    document.getElementById('info-phone').textContent = info.phone || '';
+                    document.getElementById('info-address').textContent = info.address || '';
+                    document.getElementById('footer-hours').innerHTML = (info.hours || '').replace(/\n/g, '<br>');
+                    document.getElementById('footer-phone').textContent = `Teléfono: ${info.phone || ''}`;
+                    document.getElementById('footer-address').textContent = info.address || '';
+                } else {
+                    const hoursEn = (info.hours || '').replace('Lunes a Sábado', 'Monday - Saturday').replace('Domingo', 'Sunday');
+                    document.getElementById('info-hours').innerHTML = hoursEn.replace(/\n/g, '<br>');
+                    document.getElementById('info-phone').textContent = info.phone || '';
+                    document.getElementById('info-address').textContent = info.address || '';
+                    document.getElementById('footer-hours').innerHTML = hoursEn.replace(/\n/g, '<br>');
+                    document.getElementById('footer-phone').textContent = `Phone: ${info.phone || ''}`;
+                    document.getElementById('footer-address').textContent = info.address || '';
+                }
+            }
+            
+            // Actualizar dirección del hero
+            if (window.MENU_TECH_STATE && window.MENU_TECH_STATE.heroAddress) {
+                document.getElementById('hero-address').textContent = window.MENU_TECH_STATE.heroAddress;
+            }
+            
+            // Cambiar estilos de los botones de idioma
+            const esBtn = document.getElementById('lang-es');
+            const enBtn = document.getElementById('lang-en');
+            if (esBtn && enBtn) {
+                if (lang === 'es') {
+                    esBtn.style.fontWeight = '700';
+                    esBtn.style.color = 'var(--color-primary)';
+                    enBtn.style.fontWeight = '400';
+                    enBtn.style.color = '#999';
+                } else {
+                    enBtn.style.fontWeight = '700';
+                    enBtn.style.color = 'var(--color-primary)';
+                    esBtn.style.fontWeight = '400';
+                    esBtn.style.color = '#999';
+                }
+            }
+        }
+
+        // Función para actualizar UI desde MENU_TECH_STATE
+        function updateUI(data) {
+            if (!data) return;
+            
+            // Actualizar imágenes y datos estáticos
+            if (data.logoImg) {
+                const logo = document.getElementById('hero-logo');
+                const favicon = document.getElementById('favicon');
+                if (logo) logo.src = data.logoImg;
+                if (favicon) favicon.href = data.logoImg;
+            }
+            
+            if (data.heroImg) {
+                const heroSection = document.getElementById('hero-section');
+                if (heroSection) heroSection.style.backgroundImage = `url('${data.heroImg}')`;
+            }
+            
+            if (data.aboutImg1) {
+                const img = document.getElementById('about-img-1');
+                if (img) img.src = data.aboutImg1;
+            }
+            if (data.aboutImg2) {
+                const img = document.getElementById('about-img-2');
+                if (img) img.src = data.aboutImg2;
+            }
+            if (data.deliveryImg) {
+                const img = document.getElementById('delivery-image');
+                if (img) img.src = data.deliveryImg;
+            }
+            
+            // Gallery
+            if (data.gallery && data.gallery.length) {
+                const container = document.getElementById('gallery-container');
+                if (container) {
+                    container.innerHTML = data.gallery.map(img => `
+                        <img src="${img}" class="gallery-img" alt="Comida">
+                    `).join('');
+                }
+            }
+            
+            // Socials
+            const SOCIAL_ICONS = {
+                instagram: `<svg style="width:24px;height:24px;fill:currentColor" viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8A3.6 3.6 0 0 0 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6A3.6 3.6 0 0 0 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>`,
+                facebook: `<svg style="width:24px;height:24px;fill:currentColor" viewBox="0 0 24 24"><path d="M12 2.04C6.5 2.04 2 6.53 2 12.06C2 17.06 5.66 21.21 10.44 21.96V14.96H7.9V12.06H10.44V9.85C10.44 7.34 11.93 5.96 14.22 5.96C15.31 5.96 16.45 6.15 16.45 6.15V8.62H15.19C13.95 8.62 13.56 9.39 13.56 10.18V12.06H16.34L15.89 14.96H13.56V21.96A10 10 0 0 0 22 12.06C22 6.53 17.5 2.04 12 2.04Z"/></svg>`
+            };
+            if (data.socials) {
+                const container = document.getElementById('social-icons');
+                if (container) {
+                    container.innerHTML = data.socials.map(s => `
+                        <a href="${s.url}" target="_blank" style="color: #D7CCC8; transition: color 0.3s;" onmouseover="this.style.color='#8B5A2B'" onmouseout="this.style.color='#D7CCC8'">
+                            ${SOCIAL_ICONS[s.platform] || ''}
+                        </a>
+                    `).join('');
+                }
+            }
+            
+            // Aplicar idioma actual después de actualizar datos
+            applyLanguage(currentLang);
+        }
+        
+        // Escuchar mensajes del editor
+        window.addEventListener('message', (event) => {
+            if (event.data.type === 'UPDATE_CONTENT') {
+                updateUI(event.data.data);
+            }
+        });
+        
+        // Inicializar
+        document.addEventListener('DOMContentLoaded', () => {
+            if (window.MENU_TECH_STATE) {
+                updateUI(window.MENU_TECH_STATE);
+            }
+            
+            const esBtn = document.getElementById('lang-es');
+            const enBtn = document.getElementById('lang-en');
+            if (esBtn) esBtn.addEventListener('click', () => applyLanguage('es'));
+            if (enBtn) enBtn.addEventListener('click', () => applyLanguage('en'));
+        });
+        
+        // Navbar Toggle para móvil
+        const navbarToggler = document.getElementById('navbar-toggler');
+        const navMenu = document.getElementById('nav-menu');
+        
+        if (navbarToggler) {
+            navbarToggler.addEventListener('click', () => {
+                navMenu.classList.toggle('active');
+                const icons = navbarToggler.querySelectorAll('.toggler-icon');
+                icons.forEach((icon, index) => {
+                    if (navMenu.classList.contains('active')) {
+                        if (index === 0) icon.style.transform = 'rotate(45deg) translate(5px, 5px)';
+                        else if (index === 1) icon.style.opacity = '0';
+                        else if (index === 2) icon.style.transform = 'rotate(-45deg) translate(5px, -5px)';
+                    } else {
+                        icon.style.transform = 'none';
+                        icon.style.opacity = '1';
+                    }
+                });
+            });
+            
+            document.addEventListener('click', (e) => {
+                if (!navbarToggler.contains(e.target) && !navMenu.contains(e.target)) {
+                    navMenu.classList.remove('active');
+                    const icons = navbarToggler.querySelectorAll('.toggler-icon');
+                    icons.forEach(icon => {
+                        icon.style.transform = 'none';
+                        icon.style.opacity = '1';
+                    });
+                }
+            });
+        }
+        
+        // Navbar scroll effect
+        const navbar = document.querySelector('.navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                navbar.style.padding = '10px 0';
+                navbar.style.boxShadow = '0 2px 20px rgba(0, 0, 0, 0.15)';
+            } else {
+                navbar.style.padding = '15px 0';
+                navbar.style.boxShadow = '0 2px 10px rgba(0, 0, 0, 0.1)';
+            }
+        });
+        
+        // Smooth scroll para enlaces internos
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+        
+        // Animaciones al hacer scroll
+        const observerOptions = { root: null, rootMargin: '0px', threshold: 0.1 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+        
+        document.querySelectorAll('section').forEach(section => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(30px)';
+            section.style.transition = 'all 0.6s ease-out';
+            observer.observe(section);
+        });
+        
+        if (document.querySelector('.hero')) {
+            document.querySelector('.hero').style.opacity = '1';
+            document.querySelector('.hero').style.transform = 'translateY(0)';
+        }
+        
+        // Efecto hover en botones
+        document.querySelectorAll('.btn').forEach(btn => {
+            btn.addEventListener('mouseenter', function() { this.style.transform = 'translateY(-2px)'; });
+            btn.addEventListener('mouseleave', function() { this.style.transform = 'translateY(0)'; });
+        });
+    </script>
+</body>
+</html>
